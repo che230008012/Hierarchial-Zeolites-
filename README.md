@@ -12,11 +12,6 @@ This project focuses on the design, synthesis, and application of hierarchical z
 4. To evaluate the catalytic performance of the hierarchical zeolites in model reactions by measuring conversion rates and product selectivity.
 5. To establish structure–performance correlations to guide the rational design of high-efficiency hierarchical zeolite catalysts for industrial applications.
 
-# Created By - 
-Vedika Butle [230008012]- B.Tech.Chemical Engineering, IIT Indore
-
-Canva Link- [https://www.canva.com/design/DAGoFOwYMBc/Sc-mpO-gzNtfAvgz0cNzkQ/edit?ui=eyJEIjp7IlAiOnsiQiI6ZmFsc2V9fX0](https://www.canva.com/design/DAGoFOwYMBc/gqK05_rdCBd9wib27gNt_Q/view?utm_content=DAGoFOwYMBc&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hf222ff2a7c)
-
 # References used- 
 1. https://pubs.acs.org/doi/10.1021/la5026679
 2. https://onlinelibrary.wiley.com/doi/10.1002/ppsc.200601009
